@@ -1,0 +1,13 @@
+# 忽略 Python 编译缓存
+__pycache__/
+*.py[cod]
+
+# 忽略虚拟环境
+venv/
+.conda/
+
+# 忽略数据库文件（数据库是本地数据，通常不传到 GitHub，除非是 Demo）
+data/*.db
+
+# 忽略 macOS 系统文件
+.DS_Store
